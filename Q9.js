@@ -10,3 +10,4 @@ function vowelsCount(str){
     
     return count;
 }
+console.log(vowelsCount("my name is tadala chingeni")); 
