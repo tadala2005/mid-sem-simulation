@@ -2,7 +2,7 @@
 let post = {
     postId: 123456789,
     author: "Tadala Chingeni",
-    content: 783876,
+    content: 97439879,
     engangements: {
         likes:100,
         loves:150 ,
@@ -51,3 +51,16 @@ function Post(postId, author, content, engagements, comments, privacy) {
     this.createdAt = new Date();
     this.updatedAt = new Date();
 }
+
+// Add a new comment
+post.comments.push({
+    user: 123456,
+    comment: "Great post!",
+    timestamp: new Date()
+});
+
+//Increment the likes by 1
+post.engagements.likes += 1;
+
+//Delete one tag
+post.tags.pop(); // Removes the last tag from the tags array
