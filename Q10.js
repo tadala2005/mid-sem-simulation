@@ -63,4 +63,13 @@ post.comments.push({
 post.engagements.likes += 1;
 
 //Delete one tag
-post.tags.pop(); // Removes the last tag from the tags array
+post.tags.pop(); 
+
+
+//Demonstrate the conversion of the object to JSON and back to JS object
+let postJSON = JSON.stringify(post);// Convert to JSON string
+console.log(postJSON); // Display the JSON string
+
+
+let postObject = JSON.parse(postJSON);// Convert back to JS object
+console.log(postObject); // Display the JS object
