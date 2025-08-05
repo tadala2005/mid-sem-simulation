@@ -1,7 +1,6 @@
 
-
 function countVowels(sentence) {
-    const vowels = 'aeiouAEIOU';
+    const vowels = ['a', 'e', 'i', 'o', 'u'];
     const vowelCount = {};
 
     for (let char of sentence) {
@@ -17,3 +16,4 @@ function countVowels(sentence) {
 
     return vowelCount;
 }
+console.log(countVowels("Hello World! This is a test sentence.")); 
